@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shahjalal Medical Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .scroll-mt-24 {
+        scroll-margin-top: 6rem;
+      }
+
+      /* Animations */
+      @keyframes float {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-12px); }
+      }
+      
+      @keyframes float-subtle {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-6px); }
+      }
+
+      @keyframes fadeIn {
+        from { 
+          opacity: 0; 
+          transform: translateY(20px) scale(0.98); 
+        }
+        to { 
+          opacity: 1; 
+          transform: translateY(0) scale(1); 
+        }
+      }
+
+      .animate-float {
+        animation: float 6s ease-in-out infinite;
+      }
+      
+      .animate-float-delayed {
+        animation: float 6s ease-in-out 3s infinite;
+      }
+
+      .animate-float-subtle {
+        animation: float-subtle 5s ease-in-out infinite;
+      }
+
+      .animate-fade-in {
+        animation: fadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+      
+      .animate-delay-100 { animation-delay: 100ms; }
+      .animate-delay-200 { animation-delay: 200ms; }
+      .animate-delay-300 { animation-delay: 300ms; }
+
+      /* iOS Water/Glass Button Styles */
+      .btn-ios {
+        position: relative;
+        overflow: hidden;
+        transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border-radius: 9999px;
+      }
+
+      .btn-ios:active {
+        transform: scale(0.96);
+      }
+
+      /* Glassy Primary (Blue) - Good for white backgrounds */
+      .btn-glass-primary {
+        background: rgba(37, 99, 235, 0.85);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3), inset 0 1px 1px rgba(255, 255, 255, 0.4);
+        color: white;
+      }
+      .btn-glass-primary:hover {
+        background: rgba(37, 99, 235, 0.95);
+        box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+        transform: translateY(-2px);
+      }
+
+      /* Glassy Light (for dark backgrounds like Hero) */
+      .btn-glass-light {
+        background: rgba(255, 255, 255, 0.15);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        color: white;
+      }
+      .btn-glass-light:hover {
+        background: rgba(255, 255, 255, 0.25);
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2), inset 0 0 10px rgba(255, 255, 255, 0.1);
+        transform: translateY(-2px);
+      }
+
+      /* Glassy Ghost (for secondary actions on light bg) */
+      .btn-glass-ghost {
+        background: rgba(255, 255, 255, 0.6);
+        border: 1px solid rgba(226, 232, 240, 0.6);
+        color: #334155;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+      .btn-glass-ghost:hover {
+        background: rgba(255, 255, 255, 0.9);
+        border-color: rgba(59, 130, 246, 0.3);
+        color: #2563eb;
+        box-shadow: 0 5px 15px rgba(37, 99, 235, 0.1);
+        transform: translateY(-1px);
+      }
+      
+      /* Admin/Form Buttons */
+      .btn-glass-success {
+        background: rgba(22, 163, 74, 0.85);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 4px 15px rgba(22, 163, 74, 0.3);
+        color: white;
+      }
+      .btn-glass-success:hover {
+        background: rgba(22, 163, 74, 0.95);
+        transform: translateY(-1px);
+      }
+
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
